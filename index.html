@@ -39,8 +39,27 @@
                             <li class="nav-item">
                                 <a class="nav-link text-white" href="#resume">Resume</a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link text-white" href="#projects">Projects</a>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" href="#" id="projectsDropdown"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Projects
+                                </a>
+
+                                <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="#web-development">
+                                            <i class="bi bi-code-slash me-2"></i>
+                                            Web Development
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#data-analytics">
+                                            <i class="bi bi-bar-chart-line me-2"></i>
+                                            Data Analytics
+                                        </a>
+                                    </li>
+                                </ul>
                             </li>
                         </ul>
                     </div>
@@ -83,9 +102,28 @@
                                 <li class="nav-item">
                                     <a class="nav-link text-white" href="#resume">Resume</a>
                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link text-white" href="#projects">Projects</a>
-                                </li>
+                                <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" href="#" id="projectsDropdown"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Projects
+                                </a>
+
+                                <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="#web-development">
+                                            <i class="bi bi-code-slash me-2"></i>
+                                            Web Development
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#data-analytics">
+                                            <i class="bi bi-bar-chart-line me-2"></i>
+                                            Data Analytics
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
                             </ul>
 
                             <!-- Mobile Icons -->
@@ -273,21 +311,43 @@
                     </div>
                 </div>
 
+                <!-- Excel -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="languagecard text-center p-4">
+                        <div class="icon">
+                            <i class="bi bi-file-earmark-excel"></i>
+                        </div>
+                        <h5 class="mt-3">Microsoft Excel</h5>
+                        <p>Data analysis and visualization.</p>
+                    </div>
+                </div>
+
+                <!-- Power BI -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="languagecard text-center p-4">
+                        <div class="icon">
+                            <i class="bi bi-bar-chart-line"></i>
+                        </div>
+                        <h5 class="mt-3">Power BI</h5>
+                        <p>Interactive dashboards and business intelligence.</p>
+                    </div>
+                </div>
+
             </div>
 
         </div>
     </div>
 
 
-    <!-- ========================== Projects ============================= -->
-    <div class="container-fluid projects py-5" id="projects">
+    <!-- ========================== Web Development Projects ============================= -->
+    <div class="container-fluid projects py-5" id="web-development">
         <div class="container">
 
             <!-- Heading -->
             <div class="row mb-5">
                 <div class="col-12 text-center">
                     <h3 class="text-primary">My Portfolio</h3>
-                    <h2 class="fw-bold text-white">Recent Projects</h2>
+                    <h2 class="fw-bold text-white">Web Development Projects</h2>
                     <p class="text-light">
                         Some of the projects I have developed using modern technologies.
                     </p>
@@ -743,6 +803,68 @@
                             <div class="mt-auto">
                                 <a href="https://github.com/SanjibFodikar/FoodOrderingSystem" target="_blank"
                                     rel="noopener noreferrer" class="btn btn-dark btn-sm">
+                                    <i class="bi bi-github"></i> Source Code
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================== Data Analytics Projects ============================= -->
+    <div class="container-fluid projects py-5" id="data-analytics">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="fw-bold text-white">Data Analytics Projects</h2>
+                    <p class="text-light">
+                        Some of the projects I have developed using modern technologies.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Project 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card h-100">
+
+                        <img src="./image/power-bi-dashboard.png" class="card-img-top project-img"
+                            alt="Ecommerce Sales Analysis Dashboard">
+
+                        <div class="card-body d-flex flex-column p-4">
+
+                            <span class="badge bg-primary align-self-start mb-3">
+                                Data Analytics
+                            </span>
+
+                            <h5 class="card-title fw-bold">
+                                E-commerce Sales Analysis
+                            </h5>
+
+                            <p class="card-text">
+                                An interactive E-commerce Sales Analysis project using
+                                Excel and Power BI to analyze sales performance,
+                                customer behavior, profit trends, and business insights
+                                through dynamic dashboards.
+                            </p>
+
+                            <div class="mb-4">
+                                <span class="tech-badge">Microsoft Excel</span>
+                                <span class="tech-badge">Power BI</span>
+                                <span class="tech-badge">Data Cleaning</span>
+                                <span class="tech-badge">Data Visualization</span>
+                            </div>
+
+                            <div class="mt-auto d-flex gap-2">
+                                <a href="https://github.com/SanjibFodikar/Ecommerce-sales-analysis" target="_blank"
+                                    class="btn btn-dark btn-sm">
                                     <i class="bi bi-github"></i> Source Code
                                 </a>
                             </div>
