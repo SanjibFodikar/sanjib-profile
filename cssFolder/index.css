@@ -1,254 +1,535 @@
-*{
+
+/* =====================================================
+   GLOBAL STYLING
+===================================================== */
+
+* {
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
     font-family: 'Outfit', sans-serif;
 }
-body{
-    background-color: #101a20;
+
+html {
+    scroll-behavior: smooth;
 }
-/*============================ navbar ============================*/
-.navContainer{
+
+body {
     background-color: #101a20;
-    border-bottom: 2px solid #ffff;
+    color: #f1f5f9;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navContainer {
+    background: rgba(16, 26, 32, 0.96);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2);
     position: fixed;
     top: 0;
+    left: 0;
+    width: 100%;
     z-index: 100;
+    backdrop-filter: blur(12px);
 }
-.navContainer i{
+
+.navContainer i {
     font-size: 20px;
 }
 
-/* ===================== Little introduction ======================= */
-.little-introduction{
+.navContainer .nav-link {
+    color: #cbd5e1;
+    transition: 0.3s ease;
+}
+
+.navContainer .nav-link:hover {
+    color: #38bdf8;
+}
+
+/* =====================================================
+   LITTLE INTRODUCTION
+===================================================== */
+
+.little-introduction {
     margin-top: 100px;
 }
-.little-introduction .introduction-image{
-    border-radius: 10px;
+
+.little-introduction .introduction-image {
+    border-radius: 15px;
     overflow: hidden;
+    border: 2px solid rgba(56, 189, 248, 0.2);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
 }
-.little-introduction .introduction h1{
-  color: #ffff;
+
+.little-introduction .introduction h1 {
+    color: #ffffff;
+    font-weight: 700;
 }
-.little-introduction .introduction span{
-    color: #1387c1;
+
+.little-introduction .introduction span {
+    color: #38bdf8;
 }
-.little-introduction .introduction p{
-    color: #ffff;
+
+.little-introduction .introduction p {
+    color: #cbd5e1;
+    line-height: 1.8;
 }
-.downloadcv{
-    background-color: #1387c1;
+
+/* Download CV Button */
+
+.downloadcv {
+    background: linear-gradient(135deg, #0284c7, #2563eb);
     border-radius: 10px;
-    padding: 10px;
+    padding: 12px;
     width: 150px;
+    text-align: center;
+    transition: all 0.3s ease;
 }
-.downloadcv a{
-    color: #ffff;
+
+.downloadcv:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.3);
+}
+
+.downloadcv a {
+    color: #ffffff;
     text-decoration: none;
+    font-weight: 600;
 }
-.downloadcv a i{
+
+.downloadcv a i {
     margin-right: 10px;
 }
-/* ==========================About us ============================= */
-#about .col-12 h2{
-  color: #ffff;
+
+/* =====================================================
+   ABOUT SECTION
+===================================================== */
+
+#about {
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
-#about .col-12 p{
-  color: #ffff;
+
+#about .col-12 h2 {
+    color: #ffffff;
+    font-weight: 700;
 }
-/* =========================
-   Language Card (Modern UI)
-========================= */
+
+#about .col-12 p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   SKILLS SECTION
+===================================================== */
+
 .languagecard {
-    background: linear-gradient(145deg, #0f172a, #111c2e);
-    border-radius: 14px;
+    background: linear-gradient(145deg, #172635, #101c29);
+    border-radius: 16px;
     padding: 25px;
     text-align: center;
     overflow: hidden;
     transition: all 0.35s ease;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
     position: relative;
 }
 
-/* Hover effect */
 .languagecard:hover {
-    transform: translateY(-12px);
-    box-shadow: 0 15px 35px rgba(20, 98, 180, 0.25);
-    border-color: rgba(20, 98, 180, 0.4);
+    transform: translateY(-10px);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 35px rgba(56, 189, 248, 0.18);
 }
 
-/* =========================
-   Icon Box
-========================= */
+/* Skill Icon Box */
+
 .languagecard .icon {
     width: 75px;
     height: 75px;
-    border-radius: 14px;
+    border-radius: 15px;
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 0 auto 15px;
-    background: rgba(20, 98, 180, 0.08);
-    border: 1px solid rgba(20, 98, 180, 0.25);
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.25);
     transition: 0.3s ease;
 }
 
 .languagecard:hover .icon {
-    background: rgba(20, 98, 180, 0.15);
+    background: rgba(56, 189, 248, 0.18);
+    transform: scale(1.08);
+}
+
+/* Skill Icons */
+
+.languagecard .icon i {
+    font-size: 32px;
+    color: #38bdf8;
+}
+
+/* Skill Titles */
+
+.languagecard h5 {
+    color: #f1f5f9;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.languagecard:hover h5 {
+    color: #38bdf8;
+}
+
+/* Skill Description */
+
+.languagecard p {
+    color: #a8b6c8;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Skill Heading */
+
+#about .skill {
+    text-align: center;
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+/* =====================================================
+   PROJECTS SECTION
+   NEON PURPLE + ELECTRIC CYAN THEME
+===================================================== */
+
+.projects {
+    background: linear-gradient(
+        135deg,
+        #0b1020,
+        #15112b,
+        #0b1020
+    );
+    padding: 70px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Project Heading */
+
+.projects h2 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.projects h2 span {
+    background: linear-gradient(90deg, #a78bfa, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Project Card */
+
+.project-card {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #1c1b35, #111827);
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Animated Gradient Border */
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(
+        120deg,
+        #8b5cf6,
+        #06b6d4,
+        #ec4899,
+        #8b5cf6
+    );
+    background-size: 300% 300%;
+    opacity: 0;
+    z-index: 0;
+    transition: opacity 0.4s ease;
+    animation: projectGlow 5s linear infinite;
+}
+
+.project-card:hover::before {
+    opacity: 1;
+}
+
+/* Inner Card Background */
+
+.project-card::after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    background: linear-gradient(145deg, #1c1b35, #111827);
+    border-radius: 17px;
+    z-index: 0;
+}
+
+/* Card Content */
+
+.project-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Card Hover */
+
+.project-card:hover {
+    transform: translateY(-12px) scale(1.01);
+    box-shadow:
+        0 15px 35px rgba(139, 92, 246, 0.2),
+        0 0 20px rgba(6, 182, 212, 0.12);
+}
+
+/* Project Images */
+
+.project-card img {
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover img {
     transform: scale(1.05);
 }
 
-/* Icon */
-.languagecard .icon i {
-    font-size: 32px;
-    color: #4ea1ff;
-}
-
-/* =========================
-   Text Styling
-========================= */
-.languagecard h5 {
-    color: #ffffff;
-    font-weight: 600;
-    margin-top: 10px;
-}
-
-.languagecard p {
-    color: #a9b4c0;
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-/* FIX: avoid global selector mistake */
-#about .skill{
-    text-align: center;
-    color: #1387c1;
-    
-}
-.projects {
-    background: #020617;
-}
-
-.project-card {
-    background: #0f172a;
-    border-radius: 10px;
-    transition: 0.3s;
-    height: 100%;
-}
-
-.project-card:hover {
-    transform: translateY(-8px);
-}
+/* Project Titles */
 
 .project-card h5 {
-    color: #fff;
+    color: #ffffff;
+    font-weight: 700;
+    transition: 0.3s ease;
 }
+
+.project-card:hover h5 {
+    color: #c4b5fd;
+}
+
+/* Project Description */
 
 .project-card p {
-    color: #cbd5f5;
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 14px;
 }
 
+/* Project Buttons */
+
 .project-btn {
-    padding: 8px 16px;
-    background: #0d6efd;
-    color: white;
-    border-radius: 5px;
+    display: inline-block;
+    padding: 9px 18px;
+    background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
     text-decoration: none;
-    transition: 0.3s;
     font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.2);
 }
 
 .project-btn:hover {
-    background: #0b5ed7;
+    background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(6, 182, 212, 0.35);
 }
 
+/* Disabled Button */
+
 .project-btn.disabled {
-    background: gray;
+    background: linear-gradient(135deg, #475569, #334155);
+    color: #cbd5e1;
     pointer-events: none;
+    box-shadow: none;
 }
+
+/* Technology Badges */
 
 .tech-badge {
     display: inline-block;
-    background-color: #dbeafe;
-    color: #1d4ed8 !important;
-    border: 1px solid #93c5fd;
+    background: rgba(139, 92, 246, 0.12);
+    color: #c4b5fd !important;
+    border: 1px solid rgba(167, 139, 250, 0.35);
     padding: 6px 12px;
-    border-radius: 6px;
+    border-radius: 20px;
     font-size: 12px;
-    font-weight: 700;
-    margin: 3px 2px;
-}
-/* ================= Resume Section ================= */
-.resume {
-    background-color: #101a20;
+    font-weight: 600;
+    margin: 4px 3px;
+    transition: all 0.3s ease;
 }
 
-/* Resume Item Card */
+.tech-badge:hover {
+    background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+    color: #ffffff !important;
+    border-color: transparent;
+    transform: translateY(-3px);
+}
+
+/* Project Gradient Animation */
+
+@keyframes projectGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* =====================================================
+   RESUME SECTION
+===================================================== */
+
+.resume {
+    background: #101a20;
+    padding: 60px 0;
+}
+
 .resume-item {
-    background: #142129;
-    padding: 20px;
-    border-radius: 10px;
+    background: linear-gradient(145deg, #172635, #101c29);
+    padding: 22px;
+    border-radius: 12px;
     margin-bottom: 15px;
-    border-left: 4px solid #1387c1;
-    transition: 0.3s;
+    border-left: 4px solid #38bdf8;
+    transition: all 0.3s ease;
 }
 
 .resume-item:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    border-left-color: #a78bfa;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
-/* Text */
 .resume-item h5 {
-    color: #fff;
+    color: #ffffff;
     font-weight: 600;
 }
 
 .resume-item span {
     display: block;
     font-size: 14px;
-    color: #1387c1;
+    color: #38bdf8;
     margin-bottom: 8px;
 }
 
 .resume-item p {
-    color: #ccc;
+    color: #cbd5e1;
     font-size: 14px;
-    line-height: 1.6;
+    line-height: 1.7;
 }
+
+/* =====================================================
+   FOOTER SECTION
+===================================================== */
+
 .footer {
-    background: #0f172a;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    background: #0b1120;
+    border-top: 1px solid rgba(56, 189, 248, 0.15);
+    padding: 30px 0;
 }
 
 .footer h5 {
     font-weight: 600;
+    color: #ffffff;
+}
+
+.footer p {
+    color: #94a3b8;
 }
 
 .footer-link {
     text-decoration: none;
     color: #cbd5f5;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .footer-link:hover {
-    color: #0d6efd;
+    color: #38bdf8;
 }
 
+/* Social Icons */
+
 .social-icon {
-    width: 40px;
-    height: 40px;
+    width: 42px;
+    height: 42px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.08);
+    background: rgba(255, 255, 255, 0.08);
     display: flex;
     align-items: center;
     justify-content: center;
     color: white;
-    transition: 0.3s;
+    transition: all 0.3s ease;
     font-size: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .social-icon:hover {
-    background: #0d6efd;
+    background: linear-gradient(135deg, #8b5cf6, #06b6d4);
     transform: translateY(-4px);
+    color: #ffffff;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .little-introduction {
+        margin-top: 85px;
+    }
+
+    .projects {
+        padding: 45px 0;
+    }
+
+    .project-card {
+        border-radius: 14px;
+    }
+
+    .project-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .languagecard {
+        padding: 20px;
+    }
+
+    .resume-item {
+        padding: 18px;
+    }
+}
+
+/* =====================================================
+   ACCESSIBILITY - REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
 }
